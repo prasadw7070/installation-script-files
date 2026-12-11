@@ -1,4 +1,8 @@
 #!/bin/bash
+sudo su
+hostnamectl set-hostname master-node
+exit
+sudo su
 
 # Add Docker's official GPG key:
 sudo apt update
